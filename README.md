@@ -9,7 +9,6 @@ Automate everything. Break nothing. Fix what breaks.
 <a href="https://hbenali.ovh"><img src="https://img.shields.io/badge/Website-hbenali.ovh-2bbc8a?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Website"/></a>
 <a href="https://github.com/sponsors/hbenali"><img src="https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor"/></a>
 <img src="https://img.shields.io/badge/Based_in-France-0055A4?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in France"/>
-<img src="https://komarev.com/ghpvc/?username=hbenali&label=Profile%20views&color=2bbc8a&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
